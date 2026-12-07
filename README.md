@@ -20,6 +20,33 @@ webdev/
 ├── plain-blog/
 │   └── index.html
 │
+├── links-and-images/
+│   │
+│   ├── assignment/
+│   │   │
+│   │   ├── images/
+│   │   │   ├── mochi.gif
+│   │   │   ├── mochi.jpg
+│   │   │   ├── mochi.png
+│   │   │   └── mochi.svg
+│   │   │
+│   │   ├── misc/
+│   │   │   └── extras.html
+│   │   │
+│   │   ├── images.html
+│   │   ├── links.html
+│   │   └── spaces are bad.html
+│   │
+│   └── lesson/
+│       │
+│       ├── images/
+│       │   └── dog.jpg
+│       │ 
+│       ├── pages/
+│       │   └── about.html
+│       │ 
+│       └── index.html
+│
 └── README.md
 ```
 
